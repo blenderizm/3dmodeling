@@ -5,7 +5,7 @@
   "type": "module",
   "repository": {
     "type": "git",
-    "url": "https://github.com/topazonanton/blenderizm"
+    "url": "https://github.com/blenderizm/3dmodeling"
   },
   "scripts": {
     "dev": "vite --port=3000 --host=0.0.0.0",

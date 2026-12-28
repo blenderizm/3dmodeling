@@ -18,7 +18,7 @@ const translations: Record<LocaleCode, Translation> = {
 };
 
 const STORAGE_KEY = 'blenderizm-language';
-const BASE_URL = 'https://topazonanton.github.io/blenderizm';
+const BASE_URL = 'https://blenderizm.github.io/3dmodeling';
 
 const LocaleContext = createContext<LocaleContextValue | null>(null);
 
@@ -110,12 +110,12 @@ export function applyLocale(locale: LocaleCode) {
 
   const twitterImage = document.querySelector('meta[property="twitter:image"]') as HTMLMetaElement | null;
   if (twitterImage) {
-    twitterImage.setAttribute('content', 'https://topazonanton.github.io/blenderizm/assets/smart_planter_render_1782671885923-Bj4w0wLM.jpg');
+    twitterImage.setAttribute('content', 'https://blenderizm.github.io/3dmodeling/assets/smart_planter_render_1782671885923-Bj4w0wLM.jpg');
   }
 
   const ogImage = document.querySelector('meta[property="og:image"]') as HTMLMetaElement | null;
   if (ogImage) {
-    ogImage.setAttribute('content', 'https://topazonanton.github.io/blenderizm/assets/smart_planter_render_1782671885923-Bj4w0wLM.jpg');
+    ogImage.setAttribute('content', 'https://blenderizm.github.io/3dmodeling/assets/smart_planter_render_1782671885923-Bj4w0wLM.jpg');
   }
 
   window.history.replaceState({}, '', `/?lang=${locale}`);

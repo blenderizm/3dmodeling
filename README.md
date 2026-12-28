@@ -25,7 +25,7 @@ View your app in AI Studio: https://ai.studio/apps/d6c805cc-a30f-47fd-8693-c6937
 
    Once the workflow runs successfully, the preview will be available at:
 
-   https://topazonanton.github.io/blenderizm/
+   https://blenderizm.github.io/3dmodeling/
 
    You can also preview locally after building:
 

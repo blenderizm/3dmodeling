@@ -6,7 +6,7 @@ import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
   return {
-    base: '/blenderizm/',
+    base: '/3dmodeling/',
     publicDir: 'frames',
     plugins: [react(), tailwindcss()],
     resolve: {
